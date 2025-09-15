@@ -1,0 +1,36 @@
+{
+  "name": "generative-merchandise-v0",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --loader ts-node/esm src/main.ts",
+    "dev:save": "node --loader ts-node/esm src/main.ts --save-files",
+    "dev:products": "node --loader ts-node/esm src/main.ts --output-products",
+    "dev:keywords": "node --loader ts-node/esm src/main.ts --keywords-file example-keywords.json --save-files",
+    "dev:keywords:openai": "node --loader ts-node/esm src/main.ts --keywords-file example-keywords.json --openai-only --save-files",
+    "dev:openai": "node --loader ts-node/esm src/main.ts --openai-only --save-files",
+    "dev:gemini": "node --loader ts-node/esm src/main.ts --gemini-images --save-files",
+    "dev:keywords:gemini": "node --loader ts-node/esm src/main.ts --keywords-file example-keywords.json --gemini-images --save-files",
+    "scraper": "node --loader ts-node/esm src/scraper.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.5.0",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "commander": "^12.1.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.1",
+    "openai": "^4.76.0",
+    "puppeteer": "^24.15.0"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^8.2.3",
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

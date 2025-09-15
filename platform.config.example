@@ -1,0 +1,25 @@
+# Platform Configuration Example
+PLATFORM_MODE=redbubble
+PLATFORM_NAME=Redbubble
+PLATFORM_URL=redbubble.com
+
+# Image Specifications (configurable per platform)
+IMAGE_RESOLUTION=2875x3900
+IMAGE_ASPECT_RATIO=3:4
+IMAGE_FORMAT=PNG
+IMAGE_DPI=300
+
+# Platform Constraints
+MAX_TAGS=15
+MAX_TITLE_LENGTH=60
+TAG_SEPARATOR=,
+
+# API Keys
+OPENAI_API_KEY=your_openai_api_key_here
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Rate Limits (per platform)
+DALLE_RATE_LIMIT_HOUR=50
+DALLE_RATE_LIMIT_DAY=100
+GEMINI_RATE_LIMIT_HOUR=60
+GEMINI_RATE_LIMIT_DAY=1500
